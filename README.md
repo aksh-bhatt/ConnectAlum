@@ -42,5 +42,5 @@ ConnectAlum is a MERN stack web application designed to bridge the gap between s
 
 1. **Clone the repo:**  
    ```bash
-   git clone https://github.com/anil-02k/connectalum.git
-   cd connectalum
+   git clone https://github.com/aksh-bhatt/ConnectAlum.git
+   cd ConnectAlum
